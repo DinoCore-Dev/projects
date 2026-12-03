@@ -3,6 +3,7 @@
 ## Web Systems Project — MPCI & CITE PVMO Portal (`SW20261203`)
 
 - **Folder:** [`mpci_pvmo/`](mpci_pvmo/)
+- **Download ZIP (one click):** [**Download `mpci_pvmo.zip`**](mpci_pvmo.zip?raw=true)
 - **Entry Point:** [`mpci_pvmo/index.html`](mpci_pvmo/index.html) (navigates to `mpci.html`, `Philosophy.html`, `Vision.html`, `Mission.html`, `Objectives.html`, `CoreValues.html`, `citePhilosophy.html`, `citeVision.html`, `citeMission.html`, `citeObjectives.html`, and `citeCoreValues.html`)
 - **Details:** See [`mpci_pvmo/README.md`](mpci_pvmo/README.md)
 
