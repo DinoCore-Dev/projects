@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="MPCI CITE Emblem">
+  <defs>
+    <linearGradient id="citeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2D5C"/>
+      <stop offset="100%" stop-color="#061229"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#E59A1A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagonal tech shield -->
+  <polygon points="100,10 178,52 178,148 100,190 22,148 22,52" fill="url(#citeBg)" stroke="url(#cyanGrad)" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="100,22 167,58 167,142 100,178 33,142 33,58" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.65"/>
+
+  <!-- Subtle circuit lines -->
+  <g stroke="#38BDF8" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <line x1="100" y1="30" x2="100" y2="54"/>
+    <line x1="50" y1="74" x2="70" y2="85"/>
+    <line x1="150" y1="74" x2="130" y2="85"/>
+    <line x1="50" y1="126" x2="70" y2="115"/>
+    <line x1="150" y1="126" x2="130" y2="115"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="100" cy="30" r="3.5"/>
+    <circle cx="50" cy="74" r="3.5"/>
+    <circle cx="150" cy="74" r="3.5"/>
+    <circle cx="50" cy="126" r="3.5"/>
+    <circle cx="150" cy="126" r="3.5"/>
+  </g>
+
+  <!-- Central code/chip core -->
+  <rect x="64" y="64" width="72" height="60" rx="10" fill="#0B2145" stroke="url(#cyanGrad)" stroke-width="2.6"/>
+  <path d="M84 86 L74 94 L84 102" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 86 L126 94 L116 102" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="104" y1="81" x2="96" y2="107" stroke="url(#goldAccent)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- CITE Label -->
+  <rect x="56" y="136" width="88" height="24" rx="12" fill="url(#cyanGrad)"/>
+  <text x="100" y="152.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" fill="#061229" letter-spacing="2.8">CITE</text>
+</svg>

@@ -1,3 +1,13 @@
+# Projects Repository
+
+## Web Systems Project — MPCI & CITE PVMO Portal (`SW20261203`)
+
+- **Folder:** [`mpci_pvmo/`](mpci_pvmo/)
+- **Entry Point:** [`mpci_pvmo/index.html`](mpci_pvmo/index.html) (navigates to `mpci.html`, `Philosophy.html`, `Vision.html`, `Mission.html`, `Objectives.html`, `CoreValues.html`, `citePhilosophy.html`, `citeVision.html`, `citeMission.html`, `citeObjectives.html`, and `citeCoreValues.html`)
+- **Details:** See [`mpci_pvmo/README.md`](mpci_pvmo/README.md)
+
+---
+
 # Activity Compilation - ten students, ten separate packages
 
 Repository for the **Integrative Programming** activity compilation (13 activities each),
