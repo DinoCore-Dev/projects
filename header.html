@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en" data-type="service">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d31">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="description" content="Amihan Brew House — a neighborhood coffee stop in Mallig, Isabela. Explore a responsive HTML5 business header and an interactive form-controls lab.">
+  <title>Amihan Brew House — HTML5 Header &amp; Form Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Semantic business header: brand, navigation, tagline, and local address. -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Amihan Brew House home">
+        <!-- Original inline SVG logo: a warm cup and a breeze/leaf mark. -->
+        <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title logo-desc">
+          <title id="logo-title">Amihan Brew House logo</title>
+          <desc id="logo-desc">A cream coffee cup with a leaf rising like a breeze.</desc>
+          <circle cx="32" cy="32" r="31" fill="#e9c18f"/>
+          <path d="M16 28h28v15a9 9 0 0 1-9 9h-10a9 9 0 0 1-9-9V28Z" fill="#173d31"/>
+          <path d="M44 32h4a6 6 0 0 1 0 12h-5" fill="none" stroke="#173d31" stroke-width="4" stroke-linecap="round"/>
+          <path d="M19 24c0-4 4-4 4-8m6 8c0-4 4-4 4-8" fill="none" stroke="#173d31" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M36 22c1-7 7-10 13-9-1 6-5 11-13 9Z" fill="#58745a"/>
+          <path d="m36 23 8-7" fill="none" stroke="#f6f4eb" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13 55h38" stroke="#173d31" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>
+          <span class="brand-name">Amihan Brew House</span>
+          <span class="brand-note">Coffee · Community · Calm</span>
+        </span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="#our-place">Our place</a>
+          <a href="#brew-lab">Brew lab</a>
+          <a href="#html5-guide">HTML5 guide</a>
+        </div>
+        <a class="nav-cta" href="#brew-lab">Make a brew</a>
+      </nav>
+    </div>
+
+    <section class="hero" id="our-place" aria-labelledby="business-name">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="business-name">Amihan Brew <em>House.</em></h1>
+        <p class="tagline">A little warmth in every cup. Slow mornings, thoughtfully brewed. Your neighborhood pause in the heart of Mallig.</p>
+        <div class="hero-meta">
+            <div>
+              <span class="meta-label">Find us</span>
+              <address class="hero-detail">Poblacion, Mallig, Isabela, Philippines</address>
+            </div>
+            <p><span class="meta-label">Made for</span>Good coffee and unhurried company.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#brew-lab">Build a sample order</a>
+          <a class="button button-quiet" href="#html5-guide">Explore the HTML5 tags</a>
+        </div>
+      </div>
+      <aside class="hero-aside" aria-label="Our coffee mark">
+        <figure class="bean-art">
+          <svg viewBox="0 0 320 280" role="img" aria-labelledby="bean-title bean-desc">
+            <title id="bean-title">Brewed slowly, shared warmly</title>
+            <desc id="bean-desc">A hand-drawn coffee branch and steaming mug in the Amihan palette.</desc>
+            <path d="M40 222c54-30 103-65 141-118 22-31 43-47 83-62" fill="none" stroke="#b8c8b2" stroke-width="3" stroke-linecap="round"/>
+            <path d="M91 192c-26-21-32-43-23-62 22 7 38 22 42 41m22-31c-21-28-20-52-5-68 19 14 29 34 27 54m31-43c-7-26 2-45 22-56 12 19 13 40 2 58" fill="#58745a" stroke="#d8e3d3" stroke-width="2"/>
+            <path d="M116 167h111l-8 68a16 16 0 0 1-16 14h-63a16 16 0 0 1-16-14l-8-68Z" fill="#edc18b"/>
+            <path d="M227 181h16a20 20 0 0 1 0 40h-20" fill="none" stroke="#edc18b" stroke-width="10" stroke-linecap="round"/>
+            <path d="M140 152c-1-12 13-13 12-26m24 26c-1-12 13-13 12-26" fill="none" stroke="#f6f4eb" stroke-width="4" stroke-linecap="round"/>
+            <path d="M145 195c18 11 36 11 54 0" fill="none" stroke="#173d31" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="88" cy="56" r="4" fill="#edc18b"/><circle cx="275" cy="126" r="3" fill="#edc18b"/><circle cx="69" cy="112" r="2.5" fill="#f6f4eb"/>
+          </svg>
+          <figcaption class="hint hero-caption">An original little mark for slow, sunny days.</figcaption>
+        </figure>
+        <p>Locally inspired, brewed with care, and always better when shared.</p>
+      </aside>
+    </div>
+  </section>
+  </header>
+
+  <main class="wrap" id="main-content">
+    <section id="brew-lab" aria-labelledby="brew-heading">
+      <div class="section-heading">
+        <h2 id="brew-heading">Your cup, your way.</h2>
+        <p>A hands-on HTML form playground dressed up as a sample café order. Try the native controls; this demo stays in your browser and does not send or save your details.</p>
+        <p class="demo-note"><strong>Learning note:</strong> each example uses a real HTML5 input or semantic element. A visible label, sensible input type, and native browser behavior are part of good form design.</p>
+      </div>
+
+      <div class="form-shell">
+        <form class="brew-form" id="brew-form">
+          <div class="form-grid">
+            <div class="form-section"><h3>About you</h3></div>
+            <div class="field">
+              <label for="full-name">Name <span class="required" aria-hidden="true">*</span></label>
+              <input class="control" id="full-name" name="fullName" type="text" autocomplete="name" placeholder="e.g. Alex Rivera" required>
+              <p class="hint">type="text" · accepts a short line of text</p>
+            </div>
+            <div class="field">
+              <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+              <input class="control" id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com" required>
+              <p class="hint">type="email" · browser checks the address format</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input class="control" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+63 912 345 6789">
+              <p class="hint">type="tel" · shows a phone-friendly mobile keyboard</p>
+            </div>
+            <div class="field">
+              <label for="password">Demo password</label>
+              <div class="password-row">
+                <input class="control" id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters">
+                <button class="text-button" id="toggle-password" type="button" aria-controls="password" aria-pressed="false">Show</button>
+              </div>
+              <p class="hint">type="password" · characters are masked; never enter a real password here</p>
+            </div>
+
+            <div class="form-section"><h3>Your visit</h3></div>
+            <div class="field">
+              <label for="visit-date">Visit date</label>
+              <input class="control" id="visit-date" name="visitDate" type="date">
+              <p class="hint">type="date" · opens a native date picker</p>
+            </div>
+            <div class="field">
+              <label for="visit-time">Pickup time</label>
+              <input class="control" id="visit-time" name="visitTime" type="time">
+              <p class="hint">type="time" · lets you choose a time of day</p>
+            </div>
+            <div class="field">
+              <label for="drink">Choose a drink</label>
+              <select class="control" id="drink" name="drink">
+                <option value="" selected disabled>Select a drink</option>
+                <option>Kapeng barako</option>
+                <option>Flat white</option>
+                <option>Cold brew</option>
+                <option>Hot chocolate</option>
+                <option>Calamansi iced tea</option>
+              </select>
+              <p class="hint">&lt;select&gt; · choose one option from a fixed list</p>
+            </div>
+            <div class="field">
+              <label for="origin">Coffee origin</label>
+              <input class="control" id="origin" name="origin" type="text" list="origin-options" placeholder="Type or choose an origin">
+              <datalist id="origin-options">
+                <option value="Benguet"></option>
+                <option value="Kalinga"></option>
+                <option value="Sultan Kudarat"></option>
+                <option value="Local seasonal roast"></option>
+              </datalist>
+              <p class="hint">&lt;datalist&gt; · suggestions appear while you type</p>
+            </div>
+            <div class="field">
+              <label for="roast-search">Search roast notes</label>
+              <input class="control" id="roast-search" name="roastSearch" type="search" placeholder="Try chocolate or citrus">
+              <p class="hint">type="search" · a search-friendly text field</p>
+            </div>
+            <div class="field">
+              <label for="cups">Number of cups</label>
+              <input class="control" id="cups" name="cups" type="number" min="1" max="12" step="1" value="1">
+              <p class="hint">type="number" · min 1, max 12</p>
+            </div>
+            <div class="field">
+              <label for="website">Your coffee journal (optional)</label>
+              <input class="control" id="website" name="website" type="url" placeholder="https://example.com">
+              <p class="hint">type="url" · expects a complete web address</p>
+            </div>
+
+            <div class="form-section"><h3>Make it yours</h3></div>
+            <fieldset class="field">
+              <legend class="field-label">Milk preference</legend>
+              <div class="choice-list">
+                <label class="choice"><input type="radio" name="milk" value="dairy" checked> Dairy</label>
+                <label class="choice"><input type="radio" name="milk" value="oat"> Oat</label>
+                <label class="choice"><input type="radio" name="milk" value="none"> None</label>
+              </div>
+              <p class="hint">type="radio" · choose one option in this group</p>
+            </fieldset>
+            <div class="field">
+              <label for="roast">Roast strength: <output id="roast-value" for="roast">3</output> / 5</label>
+              <input id="roast" name="roast" type="range" min="1" max="5" value="3">
+              <p class="hint">type="range" · adjust the slider</p>
+            </div>
+            <div class="field">
+              <label for="accent-color">Cup sleeve color</label>
+              <input class="control" id="accent-color" name="accentColor" type="color" value="#b26a42">
+              <p class="hint">type="color" · selected <output id="color-value" for="accent-color">#b26a42</output> <span class="color-preview" id="color-preview" aria-hidden="true"></span></p>
+            </div>
+            <div class="field">
+              <label for="photo">Attach a reference photo</label>
+              <input class="control" id="photo" name="photo" type="file" accept="image/*">
+              <p class="hint" id="file-hint">type="file" · optional image, kept on this device</p>
+            </div>
+            <div class="field">
+              <label for="message">A note for the barista</label>
+              <textarea class="control" id="message" name="message" maxlength="240" placeholder="Extra hot, less sweet, or just say hello…"></textarea>
+              <p class="hint">&lt;textarea&gt; · a paragraph-sized text entry (up to 240 characters)</p>
+            </div>
+            <div class="field">
+              <span class="field-label">Updates</span>
+              <label class="choice"><input type="checkbox" name="updates" value="yes"> Send me occasional café news</label>
+              <p class="hint">type="checkbox" · an independent yes/no choice</p>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="button button-submit" type="submit">Preview my sample order</button>
+            <button class="button button-reset" type="reset">Reset form</button>
+          </div>
+          <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="side-notes" aria-labelledby="try-these">
+          <h3 id="try-these">Try these HTML5 types</h3>
+          <p>Choose a date or time, open the color picker, drag the roast slider, and try submitting with an invalid email to see built-in validation.</p>
+          <div class="tag-list" aria-label="Input types demonstrated">
+            <code>text</code><code>email</code><code>tel</code><code>password</code>
+            <code>date</code><code>time</code><code>number</code><code>url</code><code>search</code>
+            <code>color</code><code>range</code><code>file</code><code>radio</code>
+            <code>checkbox</code><code>select</code><code>datalist</code><code>textarea</code>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="semantic-section" id="html5-guide" aria-labelledby="tags-heading">
+      <div class="section-heading">
+        <h2 id="tags-heading">A quick tour of HTML5.</h2>
+        <p>Semantic tags describe what a part of the page means. They make a document easier to navigate, maintain, and interpret with assistive technology.</p>
+      </div>
+      <div class="semantic-layout">
+        <dl class="semantic-list">
+          <div><dt><code>&lt;header&gt;</code> and <code>&lt;nav&gt;</code></dt><dd>Introductory brand content and a labeled group of navigation links.</dd></div>
+          <div><dt><code>&lt;main&gt;</code> and <code>&lt;section&gt;</code></dt><dd>The page's primary content and a related, named grouping.</dd></div>
+          <div><dt><code>&lt;article&gt;</code> and <code>&lt;aside&gt;</code></dt><dd>Self-contained content and supporting content. The form tips beside the lab use <code>&lt;aside&gt;</code>.</dd></div>
+          <div><dt><code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code></dt><dd>Illustration or media grouped with its caption, as in the coffee mark above.</dd></div>
+          <div><dt><code>&lt;address&gt;</code> and <code>&lt;time&gt;</code></dt><dd>Contact information for the nearest section and machine-readable dates or times.</dd></div>
+          <div><dt><code>&lt;details&gt;</code>, <code>&lt;summary&gt;</code>, <code>&lt;mark&gt;</code></dt><dd>Native disclosure, its visible label, and a contextually highlighted phrase.</dd></div>
+          <div><dt><code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;fieldset&gt;</code></dt><dd>Input collection with programmatic labels and related controls grouped by a legend.</dd></div>
+          <div><dt><code>&lt;output&gt;</code></dt><dd>A result or calculated value associated with a form control.</dd></div>
+        </dl>
+        <article class="semantic-example" aria-labelledby="semantic-example-title">
+          <h3 id="semantic-example-title">Small semantic example</h3>
+          <p>Use the <mark>right element for the job</mark>, rather than styling generic containers to look meaningful.</p>
+          <p>Today's sample date: <time datetime="2026-12-08">December 8, 2026</time>.</p>
+          <details>
+            <summary>Why use semantic HTML?</summary>
+            <p>Landmarks and native controls help people move through a page with keyboards and screen readers, while giving browsers useful structure without extra scripting.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Amihan Brew House</strong> · Poblacion, Mallig, Isabela</p>
+      <p class="small-print">A responsive HTML5 learning sample · No data is sent or stored.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

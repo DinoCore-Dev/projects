@@ -3,6 +3,16 @@
 Repository for the **Integrative Programming** activity compilation (13 activities each),
 built for **Visual Studio 2010 / .NET Framework 4.0**.
 
+## Standalone HTML5 web demo
+
+The repository also includes a responsive, self-contained café header and HTML5 form playground. [Download SW20261201_WebSystem.zip](SW20261201_WebSystem.zip?raw=true), or use the files individually and keep the three frontend files in the same folder:
+
+- [`header.html`](header.html) — semantic page and form controls
+- [`style.css`](style.css) — mobile-first responsive styles
+- [`script.js`](script.js) — small, local-only interactions
+
+See [`README_WEB_DEMO.md`](README_WEB_DEMO.md) to run it locally and try the controls. Project-local guidance lives in [`.agents/skills/web-design/SKILL.md`](.agents/skills/web-design/SKILL.md); the added [landing-page-design skill](.agents/skills/landing-page-design/SKILL.md) is the full skill file from Elaya Design's MIT-licensed repository, with its license alongside.
+
 The repository holds **ten separate, complete compilations** - one folder and one zip each:
 
 | Student | Folder (source) | Download zip (one click) |
